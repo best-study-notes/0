@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Study Notes PDF Unlock</title>
+
+<style>
+body{
+    margin:0;
+    padding:20px;
+    background:#f5f5f5;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    color:#222;
+}
+
+iframe{
+    width:100%;
+    height:420px;
+    border:none;
+    border-radius:10px;
+}
+
+.step{
+    margin-top:20px;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+.locked{
+    opacity:0.5;
+    pointer-events:none;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.subscribe{
+    background:#ff0000;
+    color:white;
+}
+
+.like{
+    background:#1877f2;
+    color:white;
+}
+
+.comment{
+    background:#28a745;
+    color:white;
+}
+
+.pdf-btn{
+    display:inline-block;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.telegram-btn{
+    display:inline-block;
+    background:#0088cc;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.done{
+    color:green;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.info-text{
+    font-size:15px;
+    font-weight:bold;
+    color:#333;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎁 Best Study Notes PDF Unlock</h1>
+
+<iframe
+src="https://www.youtube.com/embed/pSrLhKPY_Bk"
+allowfullscreen>
+</iframe>
+
+<!-- Step 1 -->
+
+<div class="step" id="step1">
+
+<h2>▶️ Step 1 : Subscribe Channel</h2>
+
+<div style="display:flex;align-items:center;gap:15px;flex-wrap:wrap;">
+
+<button class="subscribe" onclick="subscribeNow()">
+Subscribe Now
+</button>
+
+<span class="info-text">
+Subscribe Now पर क्लिक करें, चैनल Subscribe करें और फिर इस लिंक पर वापस आएँ।
+</span>
+
+</div>
+
+<div id="subDone"></div>
+
+</div>
+
+<!-- Step 2 -->
+
+<div class="step locked" id="step2">
+
+<h2>👍 Step 2 : Like Video</h2>
+
+<div style="display:flex;align-items:center;gap:15px;flex-wrap:wrap;">
+
+<button class="like" onclick="likeVideo()">
+Like Video
+</button>
+
+<span class="info-text">
+Like Video पर क्लिक करें, वीडियो Like करें और फिर इस लिंक पर वापस आएँ।
+</span>
+
+</div>
+
+<div id="likeDone"></div>
+
+</div>
+
+<!-- Step 3 -->
+
+<div class="step locked" id="step3">
+
+<h2>💬 Step 3 : Comment Video</h2>
+
+<div style="display:flex;align-items:center;gap:15px;flex-wrap:wrap;">
+
+<button class="comment" onclick="commentVideo()">
+Comment Video
+</button>
+
+<span class="info-text">
+Comment Video पर क्लिक करें, वीडियो पर Comment करें और फिर इस लिंक पर वापस आएँ।
+</span>
+
+</div>
+
+<div id="commentDone"></div>
+
+</div>
+
+<!-- Step 4 -->
+
+<div class="step locked" id="step4">
+
+<h2>🎁 PDF Download</h2>
+
+<a
+class="pdf-btn"
+href="https://drive.google.com/file/d/1IlsMdnSyJEuON0wFzem3i6IzrSlIVniR/view?usp=sharing"
+target="_blank">
+📕📝 Download PDF </a>
+
+<br><br>
+
+<a
+class="telegram-btn"
+href="https://t.me/BestStudyNotesPro"
+target="_blank">
+🩵✈️ Join Telegram For All PDF </a>
+
+</div>
+
+</div>
+
+<script>
+
+function subscribeNow(){
+
+localStorage.setItem("subscribed","yes");
+
+window.open(
+'https://www.youtube.com/@beststudynotes?sub_confirmation=1',
+'_blank'
+);
+
+unlockSteps();
+}
+
+function likeVideo(){
+
+localStorage.setItem("liked","yes");
+
+window.open(
+'https://www.youtube.com/watch?v=pSrLhKPY_Bk',
+'_blank'
+);
+
+unlockSteps();
+}
+
+function commentVideo(){
+
+localStorage.setItem("commented","yes");
+
+window.open(
+'https://www.youtube.com/watch?v=pSrLhKPY_Bk',
+'_blank'
+);
+
+unlockSteps();
+}
+
+function unlockSteps(){
+
+if(localStorage.getItem("subscribed")){
+document.getElementById('step2').classList.remove('locked');
+document.getElementById('subDone').innerHTML =
+'<div class="done">Subscribe Step Completed</div>';
+}
+
+if(localStorage.getItem("liked")){
+document.getElementById('step3').classList.remove('locked');
+document.getElementById('likeDone').innerHTML =
+'<div class="done">Like Step Completed</div>';
+}
+
+if(localStorage.getItem("commented")){
+document.getElementById('step4').classList.remove('locked');
+document.getElementById('commentDone').innerHTML =
+'<div class="done">Comment Step Completed</div>';
+}
+}
+
+window.onload = unlockSteps;
+
+</script>
+
+</body>
+</html>
